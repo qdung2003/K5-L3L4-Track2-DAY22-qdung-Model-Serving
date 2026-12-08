@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Qwen3-1.7B so với BF16 của chính nó: Trợ lý Vận hành phải chép đúng mã đơn, biển số, giờ trong tool call nên đòi KLD ≤ 0,05 và ≥ 90 % trùng token đầu (chặt hơn ví dụ 0,10 / 85 % của GV cho 0.6B); trên 30 task tiếng Việt chỉ chấp nhận tụt 1 câu (3,3 điểm), tụt 2 câu (6,7 điểm) là trượt."
 }

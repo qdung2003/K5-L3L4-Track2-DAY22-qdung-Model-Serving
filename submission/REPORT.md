@@ -1,6 +1,6 @@
 # LAB 22 · Báo cáo: engine + quant nào cho Trợ lý Vận hành trên máy của chúng tôi?
 
-Nhóm: qdung2003 · Máy: laptop Intel Core i7-1255U (2 nhân P + 8 nhân E, 12 luồng), 16 GB RAM, chỉ có GPU tích hợp Intel UHD (không dùng), Windows 11, cắm sạc · Engine + phiên bản: llama.cpp b12977 (commit 1579b0254), bản build CPU x64 cho Windows, mặc định 10 luồng
+Nhóm: Vũ Quang Dũng · Máy: laptop Intel Core i7-1255U (2 nhân P + 8 nhân E, 12 luồng), 16 GB RAM, chỉ có GPU tích hợp Intel UHD (không dùng), Windows 11, cắm sạc · Engine + phiên bản: llama.cpp b12977 (commit 1579b0254), bản build CPU x64 cho Windows, mặc định 10 luồng
 Model: Qwen3-1.7B (tier 8gb của README; đề dùng Qwen3-8B, xem "Giới hạn") · Ngày đo: 08/12/2026
 
 ## Khuyến nghị
